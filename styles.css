@@ -227,6 +227,15 @@ footer {
   color: #888;
 }
 
+.student-info {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+}
+
+.student-info p {
+  margin-bottom: 0.3rem;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   h1 {
